@@ -13,6 +13,10 @@ Markdown is great for writing, but not everyone reads it that way. Send a `.md` 
 - **Bullet lists** and **numbered lists** with nested indentation
 - **Horizontal rules** as subtle dividers
 
+## Design and verification
+
+Markdown input is converted to a `.docx` file. The supported formatting is listed above; this is not a full Markdown renderer. Test a scratch document with a table, a fenced code block, and a nested list, then open the output in Word or LibreOffice and compare it with the input.
+
 ## Install
 
 ```bash
